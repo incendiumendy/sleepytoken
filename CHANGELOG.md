@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 (2026-12-23)
+
+- Fork of v1.1.0: a done task now closes its own open checkbox in the source markdown file (`- [ ]` becomes `- [x]`). Matching is the overlap of meaningful words between the task's title/brief and the checkbox line — at least two in common and a clear winner; a tie between two tasks is left open rather than guessed. Before, done ideas were only remembered in `~/.sleepytoken/history.json` and kept reappearing as open checkboxes every night (`src/writeback.rs`).
+
 ## Unreleased
 
 - A link or path with a number in it, like `https://github.com/acme/web-frontend-monorepo/pull/1234/files` or `_posts/2026-12-16-why-i-moved-my-blog-to-zola.md`, stays in the idea when every piece between `/`, `-` and `_` is a word or a number and at least one is a word. Keys, base64, commit hashes and long runs of numbers are still hidden. Before, the number was enough for the run to be shown as `[redacted]`, as in `Review https://github.[redacted] before Friday` (#473).
