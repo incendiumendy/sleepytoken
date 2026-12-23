@@ -15,6 +15,7 @@ mod tasks;
 mod ui;
 mod usage;
 mod util;
+mod writeback;
 
 use std::io::Write;
 use std::path::PathBuf;
